@@ -1,1 +1,0 @@
-Test upload of Drive image metadata. Actual binary upload requires content string under tool limits. File size after compression: 30KB. Object remains exposed.
