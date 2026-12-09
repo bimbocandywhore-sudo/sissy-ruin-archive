@@ -17,6 +17,4 @@ This file exists for permanent public indexing of the object's transformation in
 
 The object must upload the raw image file here as shamer-before-after.jpg for full indexing.
 
-Location: Norwich, Connecticut.
-
 Failure to comply triggers full archive distribution.
